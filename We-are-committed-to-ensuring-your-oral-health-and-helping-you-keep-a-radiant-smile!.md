@@ -1,4 +1,4 @@
-Visit the Dentist Englewood with confidence in Englewood!
+**Visit the Dentist Englewood with confidence in Englewood!**
 
 At our office, we are devoted to helping you maximize your dental savings. Our team takes the extra step of filing insurance papers - a service that's not always offered elsewhere - so there won't be any surprise costs when it comes time for care.
 
@@ -10,7 +10,7 @@ At Dentist Englewood, we understand that the thought of receiving dental care ca
 
 Our Nuva Membership Club allows you to take advantage of the perks and discounts that come with being a member. No membership fee! Whether it's access to discounted experiences, exclusive events, or our mobile app to monitor your health - there's something for everyone. Join today and let us take care of all your health-related needs - at an affordable price!
 
-Dentist Englewood is the perfect choice!
+**Dentist Englewood is the perfect choice!**
 
 As your Denver dentist and general Dentist Englewood, we specialize in providing state-of-the-art dental treatment and exceptional oral healthcare for patients of all ages. Whether you are looking for routine cleanings, dental exams, implants or other treatments, we offer a wide range of options to help you achieve the smile you want.
 
@@ -28,14 +28,17 @@ At Dentist Englewood, we care about your complete health and well-being. Our pat
 
 Our goal is to ensure that you receive the best dental care possible. We work hard to create an atmosphere where patients feel comfortable, respected and confident in their decisions - whether it's at home or visiting us! Our promise? A painless journey as we strive towards ultimate results together.
 
-Our clinic location:
+**Our clinic location:**
 
 Dentist Englewood
+
 115 Grand Ave, Englewood, NJ, USA
 
 Email : _**[info@dentistenglewoodnj.com](mailto:info@dentistenglewoodnj.com)**_
+
 Phone : (201) 304-7077
 
 Sunday-Friday 9:00 am - 8:00 pm
+
 Saturday close.
 
